@@ -10,7 +10,15 @@
     {
       "id": "a_hierro_mata",
       "name": "A Hierro Mata",
-      "versions": []
+      "versions": [
+        {
+          "version": 1,
+          "export_date": "2026-04-21 14:22",
+          "youtube_id": "IUojRoOSBoQ",
+          "duration_seconds": 48.04,
+          "transcript_file": "transcripts/a_hierro_mata-v1.json"
+        }
+      ]
     }
   ]
 }
